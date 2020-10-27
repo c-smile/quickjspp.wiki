@@ -1,6 +1,6 @@
 # QuickJS++ Wiki
 
-QuickJS++ is a version of QuickJS as it is used in [Sciter.JS](https://js.sciter.com).
+The QuickJS++ is a version of [QuickJS](https://github.com/bellard/quickjs/issues) as it is used in [Sciter.JS](https://js.sciter.com).
 
 QuickJS++ contains following changes and extensions:
 
