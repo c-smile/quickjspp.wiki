@@ -84,7 +84,7 @@ var listItems = ["one","two", "three"];
 
 function renderList() {
   return <ul class={className}>
-    { listItems.map((item) => <li>{item}</li> ) }
+    { listItems.map( item => <li>{item}</li> ) }
   </ul>
 }
 ```
@@ -101,5 +101,5 @@ to generate list:
 
 To enable JSX support on QuickJS from this repository define CONFIG_JSX option while compiling.
 
-[premake5.lua](https://github.com/c-smile/quickjspp/blob/master/premake5.lua) script already configured to define CONFIG_JSX.
+[premake5.lua](https://github.com/c-smile/quickjspp/blob/master/premake5.lua#L23) script already defines CONFIG_JSX.
 
