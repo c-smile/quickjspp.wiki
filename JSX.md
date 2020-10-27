@@ -96,3 +96,10 @@ to generate list:
   <li>three</li>
 </ul>
 ```  
+
+# To enable JSX support
+
+To enable JSX support on QuickJS from this repository define CONFIG_JSX option while compiling.
+
+[premake5.lua](https://github.com/c-smile/quickjspp/blob/master/premake5.lua) script already configured to define CONFIG_JSX.
+
